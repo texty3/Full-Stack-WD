@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        .container{
+           
+            background-color: grey;
+            padding: 20px;
+            /* height: 80vh; */
+
+
+
+            display:flex;
+            gap:10px ;
+
+            /* flex-direction: column; */
+
+            justify-content: center;
+            /* flex-wrap: wrap; */
+
+            /* align-items: flex-end; */
+
+
+
+           /* justify=>main axis  */
+           /* align=>cross axis */
+
+
+            
+
+        }
+        .item{
+
+            
+
+            background-color:red;
+            flex-shrink: 1;
+
+        }
+        .item-3{
+            width: 200px;
+
+        }
+
+        /* .item-4{
+            align-self: flex-start;
+        } */
+    </style>
+
+</head>
+<body>
+    
+    <div class="container">
+        <div class="item-1 item">item 1</div>
+        <div class="item-2 item">item 2</div>
+        <div class="item-3 item">item 3</div>
+        <div class="item-4 item">item 4</div>
+        <div class="item-5 item">item 5</div>
+        <div class="item-1 item">item 1</div>
+        <div class="item-2 item">item 2</div>
+        <div class="item-3 item">item 3</div>
+        <div class="item-4 item">item 4</div>
+        <div class="item-5 item">item 5</div>
+    </div>
+    
+</body>
+</html>

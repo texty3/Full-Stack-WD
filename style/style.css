@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;border-box;
+
+}
+body{
+    background: #f8f8f8;
+
+}
+
+header{
+    background: #ff5722;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    /* height: 500px; */
+
+
+}
+.hero{
+    height: 550px;
+    background: ;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+
+
+}
+.hero-text p{
+    font-size: 20px;
+    margin: 20px 0px;
+
+}
+.sticky-offer{
+    background: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font: size 20px; 
+
+}
+.cards{
+
+
+}
+.cards img{
+    width: ;
+    height: ;
+    overflow: ;
+}
