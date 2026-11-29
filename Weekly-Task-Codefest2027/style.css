@@ -305,15 +305,6 @@ h2 {
   transform: translateY(-6px);
 }
 
-.testimonial-card.purple {
-  background: #6d28d9;
-  color: white;
-}
-
-.testimonial-card.dark {
-  background: #2e1065;
-  color: white;
-}
 
 .quote {
   font-size: 18px;
