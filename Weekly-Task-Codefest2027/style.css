@@ -1,0 +1,448 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #2e1065;
+  background: #f5f3ff;
+}
+
+section {
+  padding: 60px 8%;
+}
+
+h2 {
+  text-align: center;
+  color: #2e1065;
+}
+
+.section-intro {
+  text-align: center;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 8%;
+  background: #2e1065;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #facc15;
+}
+
+/* Hero */
+.hero {
+  background: #f5f3ff;
+  color: #2e1065;
+  text-align: center;
+  padding: 90px 8%;
+}
+
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #6d28d9;
+  margin: 0 0 16px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.15;
+  color: #2e1065;
+  margin: 0 0 20px;
+  animation: fadeIn 1s;
+}
+
+.highlight {
+  background: linear-gradient(transparent 55%, #e9d5ff 55%);
+  color: #6d28d9;
+  padding: 0 6px;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: 0 auto 28px;
+  font-size: 18px;
+  color: #4c1d95;
+  animation: slideUp 1s;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.hero-tags span {
+  background: white;
+  border: 1px solid #ddd6fe;
+  color: #6d28d9;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #2e1065;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.hero-btn:hover {
+  background: #6d28d9;
+  transform: translateY(-3px);
+}
+
+.hero-btn span {
+  color: #4ade80;
+  margin-left: 6px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #facc15;
+  color: #2e1065;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+  background: #eab308;
+  transform: scale(1.1);
+}
+
+/* Features */
+.features {
+  background: white;
+}
+
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.feature-card {
+  background: #f5f3ff;
+  padding: 25px;
+  width: 280px;
+  border-radius: 12px;
+  border-left: 5px solid #6d28d9;
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Speakers */
+.speakers {
+  background: #f5f3ff;
+}
+
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.speaker-card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(46, 16, 101, 0.1);
+  transition: transform 0.3s;
+}
+
+.speaker-card:hover {
+  transform: scale(1.05);
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #facc15;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.role {
+  color: #6d28d9;
+}
+
+/* Schedule */
+.schedule {
+  background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+}
+
+.schedule-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.time-slot {
+  background: white;
+  padding: 16px;
+  border-radius: 14px;
+  border-left: 6px solid #6d28d9;
+  box-shadow: 0 4px 14px rgba(46, 16, 101, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.time-slot:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(109, 40, 217, 0.25);
+}
+
+.time-slot:nth-child(3n+2) {
+  border-left-color: #a855f7;
+}
+
+.time-slot:nth-child(3n) {
+  border-left-color: #facc15;
+}
+
+.time {
+  display: inline-block;
+  background: #6d28d9;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.time-slot:nth-child(3n+2) .time {
+  background: #a855f7;
+}
+
+.time-slot:nth-child(3n) .time {
+  background: #ca8a04;
+}
+
+.time-slot h3 {
+  margin: 0;
+  color: #2e1065;
+  font-size: 18px;
+}
+
+/* Testimonials */
+.testimonials {
+  background: #f5f3ff;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: white;
+  color: #2e1065;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(46, 16, 101, 0.1);
+  transition: transform 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+.testimonial-card.purple {
+  background: #6d28d9;
+  color: white;
+}
+
+.testimonial-card.dark {
+  background: #2e1065;
+  color: white;
+}
+
+.quote {
+  font-size: 18px;
+  font-style: italic;
+  margin-top: 0;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #facc15;
+  color: #2e1065;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Registration form */
+.register-form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(46, 16, 101, 0.1);
+}
+
+.register-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.register-form input,
+.register-form select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+.register-form .btn {
+  width: 100%;
+  text-align: center;
+  background: #6d28d9;
+  color: white;
+}
+
+.register-form .btn:hover {
+  background: #5b21b6;
+}
+
+/* Footer */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  background: #2e1065;
+  color: #ddd6fe;
+  padding: 40px 8%;
+}
+
+.site-footer h3 {
+  color: white;
+}
+
+.site-footer a {
+  color: #ddd6fe;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.site-footer a:hover {
+  color: #facc15;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .feature-card {
+    width: 100%;
+  }
+}
