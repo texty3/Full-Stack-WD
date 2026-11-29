@@ -24,7 +24,7 @@ h2 {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  padding: 16px 8%;
+  padding: 16px 24px;
   background: #2e1065;
   position: sticky;
   top: 0;
