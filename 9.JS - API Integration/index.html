@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Integration</title>
+</head>
+
+<body>
+
+    <script>
+
+        const users = fetch("https://fake-json-api.mock.beeceptor.com/users").then((res)=>{
+        return res.json()
+        
+        }).then(res=>{
+            console.log("res",res)
+        }).catch((err)=>{
+            console.log("err",err);
+
+        })
+        
+
+    </script>
+
+
+</body>
+
+</html>
